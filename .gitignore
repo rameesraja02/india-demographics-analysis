@@ -1,0 +1,5 @@
+.venv/
+census_2011_states.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
